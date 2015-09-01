@@ -2,7 +2,7 @@ The questions below are from [this handy repo](https://github.com/h5bp/Front-end
 
 My goal is to answer all of them.
 
-#Front-end Questions
+#Front-end Interview Questions
 
 ## Table of Contents
 
@@ -49,8 +49,20 @@ My goal is to answer all of them.
 #### HTML Questions:
 
 * What does a `doctype` do?
+
+*<!DOCTYPE> informs the browser which version of HTML (or XML) you used to write the document. Doctype is a declaration, not a tag; you can also refer to it as "document type declaration", or "DTD" for short.*
+Source: [MDN](https://developer.mozilla.org/en-US/docs/Glossary/Doctype)
+
 * What's the difference between standards mode and quirks mode?
+
+*There are now three modes used by the layout engines in web browsers: quirks mode, almost standards mode, and full standards mode. In quirks mode, layout emulates nonstandard behavior in Navigator 4 and Internet Explorer 5. This is essential in order to support websites that were built before the widespread adoption of web standards. In full standards mode, the behavior is (hopefully) the behavior described by the HTML and CSS specifications. In almost standards mode, there are only a very small number of quirks implemented.*
+Source: [MDN](https://developer.mozilla.org/en-US/docs/Quirks_Mode_and_Standards_Mode)
+
 * What's the difference between HTML and XHTML?
+
+*XHTML is HTML defined as an XML application. It sets stricter standards than HTML does, and requires more rules be followed. XHTML DOCTYPE is mandatory, and every page must contain `<html>, <head>, <title> and <body>`*
+Source: [W3Schools](http://www.w3schools.com/html/html_xhtml.asp)
+
 * Are there any problems with serving pages as `application/xhtml+xml`?
 * How do you serve a page with content in multiple languages?
 * What kind of things must you be wary of when design or developing for multilingual sites?
@@ -62,9 +74,14 @@ My goal is to answer all of them.
 * What is progressive rendering?
 * Have you used different HTML templating languages before?
 
+*HTML Templating languages include HAML, Jade, EJS, Handlebars, Mustache etc. to name a few.*
+
 #### CSS Questions:
 
 * What is the difference between classes and ID's in CSS?
+
+*Classes can be reused in CSS through multiple elements. Classes are referenced with a `.`. An ID can only be used once, and is referenced with a `#`. 
+
 * What's the difference between "resetting" and "normalizing" CSS? Which would you choose, and why?
 * Describe Floats and how they work.
 * Describe z-index and how stacking context is formed.
