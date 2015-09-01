@@ -80,7 +80,7 @@ Source: [W3Schools](http://www.w3schools.com/html/html_xhtml.asp)
 
 * What is the difference between classes and ID's in CSS?
 
-*Classes can be reused in CSS through multiple elements. Classes are referenced with a `.`. An ID can only be used once, and is referenced with a `#`. 
+*Classes can be reused in CSS through multiple elements. Classes are referenced with a `.`. An ID can only be used once, and is referenced with a `#`.*
 
 * What's the difference between "resetting" and "normalizing" CSS? Which would you choose, and why?
 * Describe Floats and how they work.
